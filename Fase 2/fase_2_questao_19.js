@@ -1,0 +1,19 @@
+const pessoas = [
+  { nome: 'Ana', cidade: 'SP' },
+  { nome: 'Lucas', cidade: 'RJ' },
+  { nome: 'Bruna', cidade: 'SP' },
+  { nome: 'Caio', cidade: 'MG' }
+];
+
+const agrupado = pessoas.reduce((acc, pessoa) => {
+  if (!acc[pessoa.cidade]) {
+    acc[pessoa.cidade] = [];
+  }
+  acc[pessoa.cidade].push(pessoa);
+  return acc;
+}, {});
+
+console.log(agrupado);
+//O reduce cria um objeto
+//Cada cidade vira uma chave
+//Pessoas são agrupadas em arrays

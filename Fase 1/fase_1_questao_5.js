@@ -1,0 +1,5 @@
+const a = [5, 6, 7];
+const b = a.slice(1);
+console.log(b);
+//Resposta B
+//O slice copia a lista a partir do indice 1
